@@ -1,0 +1,104 @@
+<resources>
+    <string name="app_name">30 Days of Financial Literacy</string>
+    <string name="detail_title">Tip of the Day</string>
+    <string name="day_prefix">Day %d</string>
+    <!-- Arrays for tips – optional if you want to keep tips in Russian only, but we include English versions for completeness -->
+    <string-array name="tip_titles">
+        <item>Set a Financial Goal</item>
+        <item>Keep a Budget</item>
+        <item>Build an Emergency Fund</item>
+        <item>Understand Your Debts</item>
+        <item>Automate Savings</item>
+        <item>Start Investing</item>
+        <item>Cancel Unused Subscriptions</item>
+        <item>Use Cashback</item>
+        <item>Plan Big Purchases</item>
+        <item>Check Your Credit History</item>
+        <item>Increase Your Income</item>
+        <item>Compare Prices</item>
+        <item>Create an Investment Portfolio</item>
+        <item>Follow Financial News</item>
+        <item>Use Tax Deductions</item>
+        <item>Avoid Payday Loans</item>
+        <item>Invest in Yourself</item>
+        <item>Use Free Financial Tools</item>
+        <item>Don’t Make Emotional Purchases</item>
+        <item>Build Retirement Savings</item>
+        <item>Insure Your Risks</item>
+        <item>Analyze Your Monthly Expenses</item>
+        <item>Use Debit Cards with Interest on Balance</item>
+        <item>Don’t Keep All Money in One Place</item>
+        <item>Review Your Mobile and Internet Plans</item>
+        <item>Learn About Taxation</item>
+        <item>Ignore Marketing Tricks</item>
+        <item>Create a Financial Cushion for Kids</item>
+        <item>Join Loyalty Programs</item>
+        <item>Summarize and Plan Next Month</item>
+    </string-array>
+
+    <string-array name="tip_short_descriptions">
+        <item>Define a specific goal: save, invest, or pay off debt.</item>
+        <item>Record all income and expenses for at least a week.</item>
+        <item>Set aside 10% of each income for emergencies.</item>
+        <item>List all loans and their interest rates.</item>
+        <item>Set up an automatic transfer to a savings account.</item>
+        <item>Learn basic tools: deposits, bonds, stocks.</item>
+        <item>Check monthly payments and cancel what you don’t use.</item>
+        <item>Get money back on everyday purchases.</item>
+        <item>Don’t buy spontaneously; save in advance.</item>
+        <item>Find out your credit score and fix errors.</item>
+        <item>Think how to earn more at your main job or find a side job.</item>
+        <item>Check prices in different stores before buying.</item>
+        <item>Diversify investments to reduce risks.</item>
+        <item>Stay informed about key rate changes and currency rates.</item>
+        <item>Get back part of the personal income tax you paid.</item>
+        <item>Avoid loans with extremely high interest.</item>
+        <item>Education, health, skills are assets that generate income.</item>
+        <item>Budget apps, deposit calculators help control finances.</item>
+        <item>Give yourself time to think before a big purchase.</item>
+        <item>Start saving for retirement as early as possible.</item>
+        <item>Take out insurance for illness, job loss, property damage.</item>
+        <item>Find categories where you can cut expenses.</item>
+        <item>Earn passive income on the money in your card.</item>
+        <item>Divide funds: savings, investments, current expenses.</item>
+        <item>You might be paying for unused services.</item>
+        <item>Learn what taxes you pay and how to optimise them.</item>
+        <item>Discounts and sales often make you buy unnecessary things.</item>
+        <item>If you have children, start saving for their future education.</item>
+        <item>Accumulate bonuses and use them to pay for purchases.</item>
+        <item>Assess your achievements and set new goals.</item>
+    </string-array>
+
+    <string-array name="tip_full_descriptions">
+        <item>Write down your main financial goal for the next year. Make it measurable (e.g., save 100,000 RUB) and set a deadline. This will be your guide.</item>
+        <item>Use an app or notebook to see where your money goes. This will help you identify unnecessary spending and reallocate funds.</item>
+        <item>An emergency fund should cover at least 3-6 months of your expenses. Start with a small amount but do it regularly.</item>
+        <item>Pay off debts with the highest interest first. Consider refinancing to lower the interest rate.</item>
+        <item>This helps you save money without noticing. Even 5% of your salary automatically transferred can grow into a significant amount over time.</item>
+        <item>Even a small amount invested regularly can yield returns. Start with low‑risk instruments.</item>
+        <item>Streaming services, gym memberships you don’t use – all eat up your budget. Redirect freed‑up money to savings.</item>
+        <item>Choose a card with good cashback on categories where you spend the most. Over a year, you can accumulate a significant sum.</item>
+        <item>If you know you will need a new laptop in six months, save for it each month. This way you avoid credit.</item>
+        <item>Once a year you can request a free report from the credit bureau. A good history helps you get loans at lower interest rates.</item>
+        <item>Professional development, freelancing, renting out unused items – there are many options. Even a small extra income accelerates achieving your goals.</item>
+        <item>Use price comparison apps. This helps you avoid overpaying.</item>
+        <item>Don’t put all your money into one asset. Diversify among stocks, bonds, real estate depending on your risk tolerance.</item>
+        <item>This helps you make better financial decisions: when to take a loan, when to open a deposit.</item>
+        <item>For education, treatment, buying a home you can get back up to 13% of the amount spent. Don’t miss this opportunity.</item>
+        <item>Payday loans can lead to a debt trap. If you need money, it’s better to go to a bank or borrow from relatives.</item>
+        <item>Money invested in self‑development pays off many times over.</item>
+        <item>With their help, it’s easier to control finances and plan.</item>
+        <item>The 24‑hour rule: if you want to buy something expensive, wait a day. Often the desire fades.</item>
+        <item>The earlier you start, the longer compound interest works. Even 1000 RUB a month can turn into a substantial amount.</item>
+        <item>Insurance protects you from financial disasters.</item>
+        <item>At the end of each month, summarise and adjust your budget.</item>
+        <item>Many banks now offer 5-7% per annum on the balance. This is better than keeping money under the mattress.</item>
+        <item>This reduces risks and allows you to plan.</item>
+        <item>Call your operator and ask for a more favourable tariff. Savings can amount to several thousand per year.</item>
+        <item>Knowledge of tax legislation helps avoid penalties and use benefits.</item>
+        <item>Buy only what you really need, focusing on your budget, not on “hot deals”.</item>
+        <item>Even small amounts saved now will help them in the future.</item>
+        <item>Many chains offer cashback or discounts to regular customers. Don’t neglect this.</item>
+        <item>Financial literacy is a skill that requires constant attention. Keep up the good work!</item>
+    </string-array>
+</resources>
